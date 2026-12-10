@@ -1,4 +1,4 @@
-from aiogram import Router
+from aiogram import Router, F
 from aiogram.fsm.context import FSMContext
 from aiogram.types import Message
 
@@ -24,7 +24,7 @@ async def process_table_name(message: Message, state: FSMContext) -> None:
     await message.answer("Шаг 2. Сколько столбцов будет в таблице? Введи число.")
 
 
-@router.message(TableForm.columns_count)
+@router.message(F.text, TableForm.columns_count)
 async def process_columns_count(message: Message, state: FSMContext) -> None:
     if not message.text.isdigit() or int(message.text) <= 0:
         await message.answer("Введи целое число больше нуля.")
