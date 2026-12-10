@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Секреты
+.env
+
+# База данных и временные файлы
+database.db
+downloads/
+*.ogg
+*.wav
+*.mp3
+
+# PyCharm
+.idea/
+
+# ОС
+.DS_Store
+Thumbs.db
