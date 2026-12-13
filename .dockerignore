@@ -1,0 +1,11 @@
+```text
+.env
+venv/
+__pycache__/
+*.pyc
+.git/
+data/
+*.db
+*.sqlite3
+docs/
+.idea/

@@ -8,5 +8,15 @@ class TableForm(StatesGroup):
 
 
 class RecordForm(StatesGroup):
-    table_name = State()  # выбираем таблицу
-    field = State()  # универсальное состояние «введите очередное поле»
+    field = State()
+
+
+class DelRecordForm(StatesGroup):
+    choose_id = State()
+    confirm = State()
+
+
+class EditRecordForm(StatesGroup):
+    choose_id = State()
+    choose_field = State()
+    new_value = State()
