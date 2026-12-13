@@ -1,4 +1,4 @@
-# 🤖 TablemateBot
+# 🤖 AssistantTablesBot
 
 Telegram-бот для управления таблицами SQLite: создание таблиц и ведение записей
 без SQL-запросов, всё прямо в чате.
